@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Housey ticket</title>
+</head>
+<body>
+    <h1>Your Housey Ticket</h1>
+    <table>
+        {% for row in ticket %}
+        <tr>
+            {% for cell in row %}
+            {% if cell %}
+            <td style="width: 30px; height: 30px; text-align: center; border: 1px solid black;">{{ cell }}</td>
+            {% else %}
+            <td style="width: 30px; height: 30px; text-align: center; border: 1px solid black;">-</td>
+            {% endif %}
+            {% endfor %}
+        </tr>
+        {% endfor %}
+
+    </table>
+</body>
+</html>
